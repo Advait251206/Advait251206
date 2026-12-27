@@ -78,9 +78,9 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
     </td>
     <td colspan="15" width="25%" align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/owasp/ffffff" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/owasp-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/owasp/000000" />
-        <img src="https://cdn.simpleicons.org/owasp/ffffff" width="50"/>
+        <img src="./assets/owasp-dark.svg" width="50"/>
       </picture><br>
       <sub>OWASP</sub>
     </td>
