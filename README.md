@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://res.cloudinary.com/dyormiiop/image/upload/q_auto/f_auto/v1776461700/Hacking_i6dlqi.jpg" alt="Cybersecurity Banner" width="100%" style="border-radius: 6px;" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/dyormiiop/image/upload/v1798354755/Hacking_Dark_Mode_eaewb7.jpg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/dyormiiop/image/upload/v1798354758/Hacking_Light_Mode_g5lp55.jpg" />
+    <img src="https://res.cloudinary.com/dyormiiop/image/upload/v1798354755/Hacking_Dark_Mode_eaewb7.jpg" alt="Cybersecurity Banner" width="100%" style="border-radius: 6px;" />
+  </picture>
 </div>
 
 <div align="center">
