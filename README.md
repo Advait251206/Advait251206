@@ -87,27 +87,51 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
   </tr>
   <tr>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=python" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light" />
+        <img src="https://skillicons.dev/icons?i=python" width="50"/>
+      </picture><br>
       <sub>Python</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=java" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light" />
+        <img src="https://skillicons.dev/icons?i=java" width="50"/>
+      </picture><br>
       <sub>Java</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=c" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c&theme=light" />
+        <img src="https://skillicons.dev/icons?i=c" width="50"/>
+      </picture><br>
       <sub>C</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=cpp" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp&theme=light" />
+        <img src="https://skillicons.dev/icons?i=cpp" width="50"/>
+      </picture><br>
       <sub>C++</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=js" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light" />
+        <img src="https://skillicons.dev/icons?i=js" width="50"/>
+      </picture><br>
       <sub>JavaScript</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=bash" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=bash&theme=light" />
+        <img src="https://skillicons.dev/icons?i=bash" width="50"/>
+      </picture><br>
       <sub>Bash</sub>
     </td>
   </tr>
@@ -117,27 +141,51 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
   </tr>
   <tr>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=ts" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light" />
+        <img src="https://skillicons.dev/icons?i=ts" width="50"/>
+      </picture><br>
       <sub>TypeScript</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=react" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" />
+        <img src="https://skillicons.dev/icons?i=react" width="50"/>
+      </picture><br>
       <sub>React</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tailwind&theme=light" />
+        <img src="https://skillicons.dev/icons?i=tailwind" width="50"/>
+      </picture><br>
       <sub>Tailwind CSS</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" />
+        <img src="https://skillicons.dev/icons?i=nodejs" width="50"/>
+      </picture><br>
       <sub>Node.js</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=express" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express&theme=light" />
+        <img src="https://skillicons.dev/icons?i=express" width="50"/>
+      </picture><br>
       <sub>Express.js</sub>
     </td>
     <td colspan="10" width="16%" align="center">
-      <img src="https://skillicons.dev/icons?i=mongodb" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb&theme=light" />
+        <img src="https://skillicons.dev/icons?i=mongodb" width="50"/>
+      </picture><br>
       <sub>MongoDB</sub>
     </td>
   </tr>
@@ -147,15 +195,27 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
   </tr>
   <tr>
     <td colspan="12" width="20%" align="center">
-      <img src="https://skillicons.dev/icons?i=kali" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kali" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kali&theme=light" />
+        <img src="https://skillicons.dev/icons?i=kali" width="50"/>
+      </picture><br>
       <sub>Kali Linux</sub>
     </td>
     <td colspan="12" width="20%" align="center">
-      <img src="https://skillicons.dev/icons?i=ubuntu" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ubuntu" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ubuntu&theme=light" />
+        <img src="https://skillicons.dev/icons?i=ubuntu" width="50"/>
+      </picture><br>
       <sub>Ubuntu</sub>
     </td>
     <td colspan="12" width="20%" align="center">
-      <img src="https://skillicons.dev/icons?i=windows" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=windows&theme=light" />
+        <img src="https://skillicons.dev/icons?i=windows" width="50"/>
+      </picture><br>
       <sub>Windows</sub>
     </td>
     <td colspan="12" width="20%" align="center">
@@ -173,11 +233,19 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
   </tr>
   <tr>
     <td colspan="20" width="33%" align="center">
-      <img src="https://skillicons.dev/icons?i=arduino" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arduino&theme=light" />
+        <img src="https://skillicons.dev/icons?i=arduino" width="50"/>
+      </picture><br>
       <sub>Arduino</sub>
     </td>
     <td colspan="20" width="33%" align="center">
-      <img src="https://skillicons.dev/icons?i=raspberrypi" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=raspberrypi" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=raspberrypi&theme=light" />
+        <img src="https://skillicons.dev/icons?i=raspberrypi" width="50"/>
+      </picture><br>
       <sub>Raspberry Pi</sub>
     </td>
     <td colspan="20" width="33%" align="center">
