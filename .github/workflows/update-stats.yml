@@ -18,7 +18,7 @@ jobs:
       - name: Create Assets Directory
         run: mkdir -p assets
 
-      - name: Generate GitHub Stats
+      - name: Generate GitHub Stats (Dark)
         uses: stats-organization/github-readme-stats-action@v1
         with:
           token: ${{ secrets.GH_PAT }}
@@ -26,12 +26,25 @@ jobs:
           options: "username=Advait251206&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF00&text_color=ffffff&icon_color=00FF00&border_radius=6&count_private=true"
           path: assets/github-stats.svg
 
-      - name: Fetch Streak Stats
+      - name: Generate GitHub Stats (Light)
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          token: ${{ secrets.GH_PAT }}
+          card: stats
+          options: "username=Advait251206&show_icons=true&hide_border=true&bg_color=f6f8fa&title_color=1a7f37&text_color=24292f&icon_color=1a7f37&border_radius=6&count_private=true"
+          path: assets/github-stats-light.svg
+
+      - name: Fetch Streak Stats (Dark)
         run: |
           curl -s "https://github-readme-streak-stats.herokuapp.com/?user=Advait251206&theme=dark&hide_border=true&background=0D1117&ring=00FF00&fire=00FF00&currStreakNum=ffffff&currStreakLabel=00FF00&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&border_radius=6&v=${{ github.run_id }}" -o temp_streak.svg
           if grep -q "<svg" temp_streak.svg; then mv temp_streak.svg assets/github-streak.svg; fi
 
-      - name: Generate Activity Graph
+      - name: Fetch Streak Stats (Light)
+        run: |
+          curl -s "https://github-readme-streak-stats.herokuapp.com/?user=Advait251206&theme=default&hide_border=true&background=f6f8fa&ring=1a7f37&fire=1a7f37&currStreakNum=24292f&currStreakLabel=1a7f37&sideNums=24292f&sideLabels=24292f&dates=57606a&border_radius=6&v=${{ github.run_id }}" -o temp_streak_light.svg
+          if grep -q "<svg" temp_streak_light.svg; then mv temp_streak_light.svg assets/github-streak-light.svg; fi
+
+      - name: Generate Activity Graph (Dark)
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: Advait251206
@@ -39,7 +52,15 @@ jobs:
           output_path: assets/activity-graph.svg
           token: ${{ secrets.GH_PAT }}
 
-      - name: Generate Top Languages
+      - name: Generate Activity Graph (Light)
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: Advait251206
+          options: bg_color=f6f8fa&color=1a7f37&line=1a7f37&point=24292f&area=true&hide_border=true&border_radius=6
+          output_path: assets/activity-graph-light.svg
+          token: ${{ secrets.GH_PAT }}
+
+      - name: Generate Top Languages (Dark)
         uses: stats-organization/github-readme-stats-action@v1
         with:
           token: ${{ secrets.GH_PAT }}
@@ -47,10 +68,20 @@ jobs:
           options: "username=Advait251206&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF00&text_color=ffffff&icon_color=00FF00&border_radius=6"
           path: assets/top-langs.svg
 
+      - name: Generate Top Languages (Light)
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          token: ${{ secrets.GH_PAT }}
+          card: top-langs
+          options: "username=Advait251206&layout=compact&hide_border=true&bg_color=f6f8fa&title_color=1a7f37&text_color=24292f&icon_color=1a7f37&border_radius=6"
+          path: assets/top-langs-light.svg
+
       - name: Sanitize SVGs (Remove leading whitespace)
         run: |
           perl -0777 -pi -e 's/^\s+//' assets/github-stats.svg
+          perl -0777 -pi -e 's/^\s+//' assets/github-stats-light.svg
           perl -0777 -pi -e 's/^\s+//' assets/top-langs.svg
+          perl -0777 -pi -e 's/^\s+//' assets/top-langs-light.svg
 
       - name: Commit and Push Changes
         run: |

@@ -196,16 +196,32 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
 </div>
 
 <div align="center">
-  <img src="./assets/github-stats.svg" alt="Advait's GitHub Stats" width="48%" />
-  <img src="./assets/github-streak.svg" alt="Advait's GitHub Streak" width="48%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+    <img src="./assets/github-stats.svg" alt="Advait's GitHub Stats" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-streak.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-streak-light.svg" />
+    <img src="./assets/github-streak.svg" alt="Advait's GitHub Streak" width="48%" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="./assets/top-langs.svg" alt="Top Languages" width="48%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+    <img src="./assets/top-langs.svg" alt="Top Languages" width="48%" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="./assets/activity-graph.svg" alt="Advait's Activity Graph" width="98%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-graph.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-graph-light.svg" />
+    <img src="./assets/activity-graph.svg" alt="Advait's Activity Graph" width="98%" />
+  </picture>
 </div>
 
 ## 📫 Let's Connect
