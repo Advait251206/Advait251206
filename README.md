@@ -77,7 +77,11 @@ Right now, I’m focused on strengthening my core computer science knowledge to 
       <sub>Nmap</sub>
     </td>
     <td colspan="15" width="25%" align="center">
-      <img src="https://cdn.simpleicons.org/owasp/000000" width="50"/><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/owasp/ffffff" />
+        <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/owasp/000000" />
+        <img src="https://cdn.simpleicons.org/owasp/ffffff" width="50"/>
+      </picture><br>
       <sub>OWASP</sub>
     </td>
   </tr>
