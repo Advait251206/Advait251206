@@ -8,7 +8,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Advait Kawale's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 412, Total Commits  (last year) : 730, Total PRs: 1002, Total Issues: 11, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 412, Total Commits  (last year) : 730, Total PRs: 1003, Total Issues: 11, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -72,7 +72,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 41.51382683900536;
+        stroke-dashoffset: 41.513826036611796;
       }
     }
   
